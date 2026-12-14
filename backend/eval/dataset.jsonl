@@ -1,0 +1,3 @@
+{"job": "genai_engineer", "expected_requirements": ["python", "rag", "vector database", "langgraph", "docker"], "expected_gaps": ["kubernetes", "fine-tuning"], "expected_covered": ["python", "rag", "vector", "langchain"]}
+{"job": "forward_deployed_engineer", "expected_requirements": ["python", "sql", "rest api", "llm agents", "communication", "docker"], "expected_gaps": [], "expected_covered": ["python", "rest api", "llm agents", "telephony", "fintech"]}
+{"job": "ml_platform_engineer", "expected_requirements": ["kubernetes", "terraform", "spark", "mlflow", "scala"], "expected_gaps": ["kubernetes", "mlflow", "scala"], "expected_covered": []}

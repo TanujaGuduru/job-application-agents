@@ -1,0 +1,20 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: ./backend/.env
+        required: false
+    environment:
+      DATABASE_PATH: /app/data/db/applications.db
+    volumes:
+      - chroma:/app/.chroma
+      - apps:/app/data/db
+      # mount your own resume/notes instead of the sample profile:
+      # - ./my-profile:/app/data/profile
+    restart: unless-stopped
+
+volumes:
+  chroma:
+  apps:
